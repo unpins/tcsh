@@ -71,9 +71,7 @@ The [Releases](https://github.com/unpins/tcsh/releases) page has standalone bina
   `/usr/share/terminfo` on the host: a curated set of terminal descriptions is
   inside the binary.
 
-- **Windows via Cosmopolitan.** mingw can't host tcsh (no `fork`, job control,
-  or POSIX signals), so the Windows binary goes through cosmo. There the `lock`
-  builtin checks the password with plain `crypt` (Windows has no `/etc/shadow`).
+- **Windows:** the `lock` builtin checks the password with plain `crypt` (Windows has no `/etc/shadow`).
 
 - **Tests:** tcsh's test suite runs on native builds (0 failures under
   static-musl) and is skipped on cross targets the build host can't execute.
